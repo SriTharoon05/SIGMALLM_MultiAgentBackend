@@ -1,0 +1,38 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+
+# Django migrations
+**/migrations/*.py
+!**/migrations/__init__.py
+
+# Environment
+.env
+.env.*
+venv/
+env/
+ENV/
+
+# Static files
+staticfiles/
+static/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
